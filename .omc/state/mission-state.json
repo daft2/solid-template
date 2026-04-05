@@ -1,0 +1,201 @@
+{
+  "updatedAt": "2026-04-05T08:03:36.039Z",
+  "missions": [
+    {
+      "id": "session:71454fb8-1729-4c43-beb3-f6a045df8479:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-04-05T08:00:50.089Z",
+      "updatedAt": "2026-04-05T08:03:36.039Z",
+      "status": "running",
+      "workerCount": 15,
+      "taskCounts": {
+        "total": 15,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 3,
+        "completed": 12,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "worker-1:ab16ee5",
+          "role": "worker-1",
+          "ownership": "ab16ee51ef0f95d5e",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:02:48.258Z"
+        },
+        {
+          "name": "worker-2:aac5913",
+          "role": "worker-2",
+          "ownership": "aac5913b1e363d83b",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:02:51.328Z"
+        },
+        {
+          "name": "worker-3:af472b5",
+          "role": "worker-3",
+          "ownership": "af472b54483ea4523",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:02:53.656Z"
+        },
+        {
+          "name": "worker-1:aa9d6a5",
+          "role": "worker-1",
+          "ownership": "aa9d6a5ab24ed0582",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:02:57.940Z"
+        },
+        {
+          "name": "worker-2:a3a1792",
+          "role": "worker-2",
+          "ownership": "a3a17920d7becaf68",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:01.718Z"
+        },
+        {
+          "name": "worker-3:a3bef4a",
+          "role": "worker-3",
+          "ownership": "a3bef4a2d3146dbee",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:05.425Z"
+        },
+        {
+          "name": "worker-1:a32f676",
+          "role": "worker-1",
+          "ownership": "a32f676ac11cbd922",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:05.737Z"
+        },
+        {
+          "name": "worker-2:a86f227",
+          "role": "worker-2",
+          "ownership": "a86f2270dbe25e2f4",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:08.835Z"
+        },
+        {
+          "name": "worker-3:aae9aa4",
+          "role": "worker-3",
+          "ownership": "aae9aa48bfa6cc129",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:18.103Z"
+        },
+        {
+          "name": "worker-1:a766f2b",
+          "role": "worker-1",
+          "ownership": "a766f2b993c2d4eee",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:21.498Z"
+        },
+        {
+          "name": "worker-2:a37b14d",
+          "role": "worker-2",
+          "ownership": "a37b14da8c82fe638",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:15.010Z"
+        },
+        {
+          "name": "worker-1:a6b78f5",
+          "role": "worker-1",
+          "ownership": "a6b78f5f834cbe223",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:35.811Z"
+        },
+        {
+          "name": "worker-2:a5a2909",
+          "role": "worker-2",
+          "ownership": "a5a2909ad770341e6",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:35.137Z"
+        },
+        {
+          "name": "worker-3:a6d7293",
+          "role": "worker-3",
+          "ownership": "a6d7293946a43daed",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:35.651Z"
+        },
+        {
+          "name": "worker-1:a319c0a",
+          "role": "worker-1",
+          "ownership": "a319c0a88725c1372",
+          "status": "running",
+          "currentStep": null,
+          "latestUpdate": null,
+          "completedSummary": null,
+          "updatedAt": "2026-04-05T08:03:36.039Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-start:a6d7293946a43daed:2026-04-05T08:03:35.651Z",
+          "at": "2026-04-05T08:03:35.651Z",
+          "kind": "update",
+          "agent": "worker-3:a6d7293",
+          "detail": "started worker-3:a6d7293",
+          "sourceKey": "session-start:a6d7293946a43daed"
+        },
+        {
+          "id": "session-stop:a6b78f5f834cbe223:2026-04-05T08:03:35.811Z",
+          "at": "2026-04-05T08:03:35.811Z",
+          "kind": "completion",
+          "agent": "worker-1:a6b78f5",
+          "detail": "completed",
+          "sourceKey": "session-stop:a6b78f5f834cbe223"
+        },
+        {
+          "id": "session-start:a319c0a88725c1372:2026-04-05T08:03:36.039Z",
+          "at": "2026-04-05T08:03:36.039Z",
+          "kind": "update",
+          "agent": "worker-1:a319c0a",
+          "detail": "started worker-1:a319c0a",
+          "sourceKey": "session-start:a319c0a88725c1372"
+        }
+      ]
+    }
+  ]
+}
